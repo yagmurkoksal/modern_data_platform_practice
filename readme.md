@@ -1,4 +1,5 @@
 # Production-Level FastAPI + Spark ETL Pipeline Project
+“This demo project was designed by ChatGPT based on Yağmur Köksal’s practice request
 
 ## Project Goal
 
@@ -51,40 +52,6 @@ Infrastructure (Docker-based):
 * airflow scheduler
 
 All services should run in a shared Docker network.
-
----
-
-# Project Structure
-
-Suggested project structure:
-
-```
-project-root
-
-api/
-    fastapi service
-
-spark/
-    spark etl jobs
-
-airflow/
-    dags
-    airflow configuration
-
-data-lake/
-    raw
-    processed
-    analytics
-
-datasets/
-    fake datasets or generators
-
-docker/
-    docker-compose
-    container configs
-
-logs/
-```
 
 ---
 
